@@ -1,0 +1,23 @@
+# 编译与运行产物
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.iobj
+
+# 编辑器配置
+.vs/
+.vscode/
+*.user
+*.suo
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
